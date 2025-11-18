@@ -1,0 +1,47 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Siteboard</title>
+    <meta name="viewport" content="width=device-width" />
+    <!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=edge" /><![endif]-->
+
+            <script>
+                window.userTokens = {
+                    idToken: 'eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImFyanVubGFpanUwQGdtYWlsLmNvbSIsImVuY19kYXRhIjoiZXlKaGJHY2lPaUprYVhJaUxDSmxibU1pT2lKQk1qVTJSME5OSW4wLi5hQm1LQ2FxWENxR1M1R08xLlB2WU1kX2hnbXlQSGpJT1pfV1IxaFBGWXd6YWZ1MUV6RWd5NEoydllTRFY3cDcyY2kxTlJvWTVhV052RDZMR09LLXdwYWZjcFdJaXNXdkM1dW9jLjh6b2xLUm5lVy1kVVhNd2NSN3FlQUEiLCJleHAiOjE3NjM5NzkwMTksImlzcyI6Imh0dHBzOi8vYXV0aC5uaWNlcGFnZS5jb20iLCJhdWQiOiJuaWNlcGFnZSIsImlhdCI6MTc2MzM3NDIyMX0.mcCHTt0C8kf4QlG-5BfZulMfoz9uD0BwbGRE4_k_hEs',
+                    refreshToken: 'eyJhbGciOiJIUzI1NiJ9.eyJlbmNfZGF0YSI6ImV5SmhiR2NpT2lKa2FYSWlMQ0psYm1NaU9pSkJNalUyUjBOTkluMC4uaG96M3RUdnJDeGVfczFaMi4ycm43Rm9INUd5RExYbXJHdEhiUWk0cm5QaE1mMnN5UEZ2RDFVWWtpZERTUW1SYVJSSlBhWFhaTzVoTGotZy40dEpLMUFNVElDekU0U3BkVnZmTVlRIiwiZXhwIjoxNzYzOTc5MDE5LCJpc3MiOiJodHRwczovL2F1dGgubmljZXBhZ2UuY29tIiwiYXVkIjoibmljZXBhZ2UiLCJpYXQiOjE3NjMzNzQyMjF9.EcnnotrEXmBWJGUINnde4voMJSgdLSog7A2fwyDAh9I'
+                };
+            </script>
+
+        <script id="loader-script" type="text/javascript"
+                src="//capp.nicepage.com/eb6bc39b453c8c920ca3346ac2fda42ea3a5d110/loader.js?ver=8.0.6"
+                data-swurl="sw.js"
+                data-assets="//capp.nicepage.com/eb6bc39b453c8c920ca3346ac2fda42ea3a5d110/"
+                data-processor="site">
+        </script>
+    <link rel="canonical" href="https://nicepage.com/editor/siteboard" />
+</head>
+<body>
+    <div id="loading-screen" style="display:flex;position:fixed;left:0px;top:0px;height:100%;width:100%;flex-flow:column;">
+        <style>
+            .horizontal-box{display:flex;flex-flow:row}
+            .spacer{flex:auto}
+            .centered-element{flex:none}
+            .message-block{margin:10px;font-family:"Open Sans";font-size:16px}
+            .button{background-color:#4c637f;border:none;color:white;padding:10px 30px;text-align:center;text-decoration:none;display:inline-block;margin-top:10px}
+            .hidden{display:none;}
+        </style>
+        <div class="spacer"></div>
+        <div class="horizontal-box">
+            <div class="spacer"></div>
+            <div class="centered-element message-block">
+                <span id="loadingApp" class="status-message"><strong>Loading...</strong></span>
+            </div>
+            <div class="spacer"></div>
+        </div>
+        <div class="spacer"></div>
+    </div>
+</body>
+</html>
+
