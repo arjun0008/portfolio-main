@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html style="font-size: 16px;" lang="en"><head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
@@ -247,4 +247,83 @@
       </div>
     </section>
   
-</body></html>
+</body></html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arjun A Laiju</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #0a0a0a;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* 🔥 Preloader */
+    #loader {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0a0a0a;
+      z-index: 10;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+
+    .spinner {
+      width: 50px;
+      height: 50px;
+      border: 2px solid rgba(255,255,255,0.1);
+      border-top: 2px solid #c8f135;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* ✨ Fade out */
+    #loader.hidden {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    iframe {
+      border: none;
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Preloader -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Your Next.js site -->
+  <iframe 
+    src="https://arjunlaiju.onrender.com"
+    onload="hideLoader()"
+  ></iframe>
+
+  <script>
+    function hideLoader() {
+      document.getElementById("loader").classList.add("hidden");
+    }
+  </script>
+
+</body>
+</html>
